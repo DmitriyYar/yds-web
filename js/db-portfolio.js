@@ -1,0 +1,42 @@
+export const portfolio = [
+	{
+		id: 1,
+		title: "Коллекция артефактов",
+		version: "Адаптивная версия",
+		description: "",
+		image: "F_B.jpg",
+		url: "my-works/F&B/f&b.html",
+	},
+	{
+		id: 2,
+		title: "Магазин Одежды",
+		version: "Адаптивная версия",
+		description: "",
+		image: "clothing-store.jpg",
+		url: "my-works/Сlothing_store/index.html",
+	},
+	{
+		id: 3,
+		title: "Манго студия",
+		version: "Десктопная версия",
+		description: "",
+		image: "mango-studio.jpg",
+		url: "my-works/Mango_Studio/index.html",
+	},
+	{
+		id: 4,
+		title: "Аква терапия",
+		version: "Десктопная версия",
+		description: "",
+		image: "aqua-therapy.jpg",
+		url: "my-works/Aqua_therapy/index.html",
+	},
+	{
+		id: 5,
+		title: "Список пользователей",
+		version: "вывод и фильтрация списка пользователей, данные получены с сайта https://jsonplaceholder.typicode.com/users",
+		description: "вывод и фильтрация списка пользователей, данные получены с сайта https://jsonplaceholder.typicode.com/users",
+		image: "list-of-users.jpg",
+		url: "my-works/JSON-DB-user/index.html",
+	},
+];
