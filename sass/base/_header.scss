@@ -1,0 +1,158 @@
+.header {
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.4);
+  // z-index: 1;
+
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    min-height: 70px;
+  }
+
+  &__modal {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    width: 400px;
+    height: 200px;
+    background-color: rgba(18, 20, 22, 0.74);
+    border-radius: 10px;
+    box-shadow: 0 0 10px 0px rgba(102, 184, 228, 0.397) inset;
+    transform: translateX(-50%) translateY(-50%);
+  }
+}
+
+.logo {
+  position: relative;
+  min-height: inherit;
+
+  & a {
+    display: flex;
+    align-items: center;
+    -moz-column-gap: 2px;
+    column-gap: 2px;
+    min-height: inherit;
+    pointer-events: none;
+  }
+  & img {
+    width: 36px;
+    height: 36px;
+  }
+
+  & span {
+    position: absolute;
+    right: -15px;
+    bottom: 15px;
+    font-family: "Long Cang", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.1rem;
+    color: var(--c-text-body-2);
+  }
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  font-family: "Tenor Sans", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.25rem;
+  align-items: stretch;
+
+  &__list {
+    display: flex;
+    justify-content: space-between;
+    -moz-column-gap: 5px;
+    column-gap: 5px;
+    // overflow-y: auto;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+  }
+
+  &__item--click {
+    overflow: auto;
+  }
+
+  // &__item:hover > .submenu {
+  //   display: block;
+  // }
+
+  &__link {
+    outline: none;
+    text-decoration: none;
+    display: block;
+    padding: 2px 14px;
+    color: var(--c-text-body-2);
+    white-space: nowrap;
+  }
+
+  &__button {
+    // сброс стилей
+    background: none;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    font: inherit;
+    display: block;
+    padding: 2px 14px;
+    color: var(--c-text-body-2);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  &-btn-toggle {
+    display: none;
+    align-self: center;
+    z-index: 2;
+    font-size: 35px;
+    color: var(--c-text-body-2);
+    cursor: pointer;
+  }
+
+  &-btn-close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    align-self: center;
+    z-index: 2;
+    font-size: 35px;
+    color: var(--c-text-body-2);
+    cursor: pointer;
+  }
+}
+
+.submenu {
+  // display: none;
+  position: absolute;
+  top: 70px;
+  margin-right: 5px;
+  min-width: 300px;
+  max-height: calc(100vh - 70px);
+  overflow-y: auto; // включили скролл только внутри
+  // overscroll-behavior-y: contain; //← вот это ключевой момент
+  // scrollbar-width: none; // скрыть скролл с экрана
+  z-index: 10;
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #2a2f36;
+    padding: 10px 10px;
+    font-size: 1rem;
+    line-height: 32px;
+    box-shadow:
+      0 0 15px 0px rgba(23, 231, 165, 0.2),
+      0 0 6px 0px rgba(23, 231, 165, 0.5) inset;
+    border-radius: 10px;
+  }
+
+  &__link {
+    color: var(--c-text-body-2);
+  }
+}

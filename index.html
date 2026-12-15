@@ -31,11 +31,11 @@
       <nav class="menu">
         <ul class="menu__list">
           <li class="menu__item"><a href="#header" class="menu__link menu__link-active">Главная</a></li>
-          <li class="menu__item"><a href="#about" class="menu__link ll">Обо мне</a></li>
+          <li class="menu__item"><a href="#about" class="menu__link">Обо мне</a></li>
           <li class="menu__item"><a href="#portfolio" class="menu__link">Портфолио</a></li>
-          <!-- <li class="menu__item menu__item--click"> -->
-            <!-- <button class="menu__button no-click__">Полезное</button> -->
-            <!-- <div class="submenu">
+          <li class="menu__item menu__item--click">
+            <button class="menu__button no-click__">Полезное</button>
+            <div class="submenu is-hidden">
               <ul class="submenu__list">
                 <li class="submenu__item"><a href="#" class="submenu__link">Полезности подменю 1</a></li>
                 <li class="submenu__item"><a href="#" class="submenu__link">Полезности подменю 2</a></li>
@@ -66,18 +66,20 @@
                   deserunt sed nemo consequuntur magnam tempora vero est praesentium consequatur dolor perspiciatis aut aperiam? Soluta
                   cum nostrum veniam optio ducimus corrupti possimus harum dolorem neque voluptatibus repudiandae perspiciatis nesciunt,
                   accusamus laboriosam amet ratione velit omnis minima accusantium? Modi nesciunt, ducimus necessitatibus corrupti enim
-                  possimus iste assumenda nam, at repudiandae maiores hic quis officiis obcaecati laudantium quae optio illo, reiciendis
+                  possimus iste assumenda nam КОНЕЦ , at repudiandae maiores hic quis officiis obcaecati laudantium quae optio illo,
+                  reiciendis
                   architecto qui labore! КОНЕЦ КОНЕЦ КОНЕЦ КОНЕЦ
                 </li>
               </ul>
-            </div> -->
-          <!-- </li> -->
+            </div>
+          </li>
           <li class="menu__item"><a href="#contacts" class="menu__link">Контакты</a></li>
-          <li class="ri-close-line menu-btn-close hide" id="menu-btn-close"></li>
+          <li class="ri-close-line menu-btn-close is-hidden" id="menu-btn-close"></li>
         </ul>
-        <div class="ri-menu-line menu-btn-toggle" id="menu-btn-open"></div>
+        <div class="ri-menu-line menu-btn-toggle" id="menu-btn-open">
+        </div>
       </nav>
-      <div class="header__modal hide">
+      <div class="header__modal is-hidden">
         <p>модальное окно</p>
       </div>
     </div>
@@ -99,14 +101,17 @@
             её решение приносит удовлетворение и чувство достижения.</p>
         </div>
         <div class="attribution">
-          <a href="https://ru.freepik.com/free-video/abstract-futuristic-tunnel-with-glowing-lights_3730878#fromView=image_search_similar&page=2&position=37&uuid=ae839bf3-f7cd-451b-9267-38a75226c1ee">Видео от wirestock</a>
+          <a
+            href="https://ru.freepik.com/free-video/abstract-futuristic-tunnel-with-glowing-lights_3730878#fromView=image_search_similar&page=2&position=37&uuid=ae839bf3-f7cd-451b-9267-38a75226c1ee">Видео
+            от wirestock</a>
           <!-- <a href="https://ru.freepik.com/free-video/abstract-data-visualization_3655197#fromView=search&page=1&position=31&uuid=cc125376-ea83-488f-a41a-2bfb28c1f2a7"
             target="_blank">Видео от jcomp</a> -->
           <!-- <a href="https://www.freepik.com/" target="_blank" class="attribution__link">Фоновое изображение, создано Freepik</a> -->
         </div>
       </div>
-      <div class="intro__video-bg">
-        <video autoplay muted loop controls>
+      <div class="intro__video">
+        <!-- <video autoplay muted loop playsinline controls poster="video/abstract-fon-poster.jpg"></video> -->
+        <video autoplay muted loop playsinline>
           <source src="video/abstract-fon.mp4" type="video/mp4">
         </video>
       </div>
@@ -153,7 +158,8 @@
           </div>
           <div class="about__description">
             <p class="about__text"> Здравствуйте, меня зовут Дмитрий.</p>
-            <p class="about__text"> По образованию я инженер-электрик, мое увлечение электроникой и программированием микроконтроллеров познакомило меня с созданием  веб-интерфейсов электронных устройств. Меня заинтересовала данная тема, которую
+            <p class="about__text"> По образованию я инженер-электрик, мое увлечение электроникой и программированием микроконтроллеров
+              познакомило меня с созданием веб-интерфейсов электронных устройств. Меня заинтересовала данная тема, которую
               изначально я&nbsp;рассматривал как хобби, но&nbsp;потом понял,
               что мне хотелось&nbsp;бы поработать в&nbsp;данной области.
             </p>
@@ -251,12 +257,12 @@
           <!-- <span>+7 987-101-20-25</span> -->
           <!-- </div> -->
           <div class="contacts__block">
-            <img src="icons/email-icon.svg" alt="">
+            <img src="icons/email-icon.svg" alt="Электронная почта"f>
             <!-- <div class="img-email"></div> -->
             <span>yaryginds@mail.ru</span>
           </div>
           <div class="contacts__block">
-            <img src="icons/telegram-icon.svg" alt="">
+            <img src="icons/telegram-icon.svg" alt="Написать в Telegram">
             <span>@Dmitry_YDS</span>
           </div>
         </div>
@@ -270,8 +276,8 @@
       </p>
     </div>
   </footer>
-  <script src="js/main.js"></script>  
-  <script src="js/portfolio-template.js" type="module"></script>  
+  <script src="js/main.js"></script>
+  <script src="js/portfolio-template.js" type="module"></script>
 </body>
 
 </html>

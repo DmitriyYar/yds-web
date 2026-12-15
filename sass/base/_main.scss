@@ -1,0 +1,469 @@
+.intro {
+  // position: relative;
+  height: calc(100vh - 70px);
+  // z-index: 10;
+
+  &__wrapper {
+    // position: relative;
+    // z-index: 1;
+    height: inherit;
+    padding: 20px 10px;
+    overflow: hidden;
+    // scrollbar-width: none;
+    /* Firefox 64 */
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__heading {
+    display: flex;
+    flex-direction: column;
+    font-family: "Tenor Sans", serif;
+    font-size: 3.43rem;
+    row-gap: 20px;
+    padding-top: 5vh;
+    text-align: center;
+    color: var(--c-text-intro-heading);
+  }
+
+  &__description {
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+    margin-top: 12vh;
+  }
+
+  &__text {
+    font-family: "Tenor Sans", serif;
+    font-size: 2rem;
+    line-height: 150%;
+    text-align: center;
+    color: var(--c-text-intro-heading);
+  }
+
+  &__video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    z-index: -1;
+    // background-color: rgba(0, 0, 0, 0.96); // 0.70
+
+    // Затемняющий слой ПОВЕРХ видео
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6); // крути прозрачность как хочешь
+    }
+
+    & > video {
+      /* Сделайте видео как минимум на 100% шире и выше */
+      min-width: 100%;
+      min-height: 100%;
+      /* Установка ширины и высоты на автоматическое значение предотвращает растягивание или сжатие видео браузером */
+      width: auto;
+      height: auto;
+      /* Center the video */
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      -o-object-fit: cover;
+      object-fit: cover;
+      opacity: 0.9; // 0.75
+    }
+  }
+}
+
+.attribution {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-left: 10px;
+  padding-bottom: 10px;
+
+  & > a {
+    font-size: 0.9em;
+    color: rgba(119, 119, 119, 0.5);
+  }
+}
+
+.section {
+  &-header {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+    margin-bottom: 35px;
+  }
+  &-title {
+    text-align: center;
+    font-size: 2.81em;
+    line-height: 100%;
+    width: 100%;
+  }
+}
+
+.arrow {
+  &-link {
+    width: 24px;
+    height: 24px;
+    margin-right: 15px;
+  }
+
+  &-link:hover > .arrow-up {
+    fill: var(--c-text-body-2);
+  }
+
+  &-up {
+    width: 24px;
+    height: 24px;
+  }
+
+  &-up--white {
+    fill: white;
+  }
+
+  &-up--black {
+    fill: black;
+  }
+}
+
+.about {
+  position: relative;
+  background-color: #d3d3d3;
+  text-align: justify;
+  padding-top: 35px;
+  padding-bottom: 35px;
+  color: #000;
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: inherit;
+    padding-bottom: 20px;
+  }
+
+  &__content {
+    display: flex;
+  }
+
+  &__text {
+    font-size: 1.56em;
+    padding-bottom: 10px;
+    text-indent: 20px;
+    line-height: 120%;
+  }
+
+  &__info {
+    flex-grow: 0.8;
+    flex-basis: 0;
+    padding: 0 20px 20px;
+  }
+
+  &__description {
+    flex-grow: 2.2;
+    flex-basis: 0;
+  }
+
+  &__avatar {
+    width: 100%;
+    box-shadow: 0 0 8px 1px #000 inset;
+  }
+
+  &__avatar img {
+    border-radius: 5%;
+    display: block;
+    max-width: 100%;
+    height: auto;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__info > img {
+    display: block;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    -o-object-fit: cover;
+    object-fit: cover;
+    opacity: 0.9;
+    box-shadow: rgba(99, 99, 99, 0.5) 0px 2px 8px 0px;
+  }
+}
+
+.education {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 10px;
+  width: 100%;
+  margin-top: 40px;
+
+  &__g {
+    display: flex;
+    align-items: center;
+  }
+
+  &__content {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    -moz-column-gap: 10px;
+    column-gap: 10px;
+  }
+
+  & p > img {
+    margin-right: 10px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    row-gap: 4px;
+    max-width: 250px;
+  }
+
+  &__list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 3px;
+    font-size: 1.1em;
+  }
+
+  &__list li img {
+    width: 20px;
+    height: 20px;
+  }
+
+  &__list span {
+    margin-left: 7px;
+  }
+}
+
+.skills {
+  position: relative;
+  padding-top: 35px;
+  padding-bottom: 35px;
+  background-color: rgba(0, 0, 0, 0.96); // 0.70
+
+  &::before {
+    content: "";
+    background-image: url("../../images/105.jpg");
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.15;
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: inherit;
+    padding-bottom: 20px;
+    z-index: 1000;
+  }
+
+  &__content {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 0 7px 0px #dddddd;
+    padding: 15px 15px;
+    margin: 0 20px;
+    border-radius: 10px;
+  }
+
+  &__card {
+    display: flex;
+    align-items: center;
+    flex-grow: 0;
+    flex-shrink: 0;
+    width: 140px;
+    box-shadow: 0 0 5px 0px #dddddd;
+    border-radius: 5px;
+    padding: 10px;
+  }
+
+  &__card > img {
+    width: 40px;
+    height: 40px;
+  }
+
+  &__card > span {
+    width: 100%;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 22px;
+    text-align: center;
+    white-space: normal;
+  }
+}
+
+.portfolio {
+  color: #000;
+  background-color: #d3d3d3;
+  padding-top: 35px;
+  padding-bottom: 35px;
+
+  &__content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-content: center;
+    -moz-column-gap: 10px;
+    column-gap: 10px;
+    row-gap: 20px;
+    height: inherit;
+  }
+
+  &__card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    overflow: hidden;
+  }
+
+  &__card > img {
+    height: 300px;
+    -o-object-fit: cover;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+
+  &__card-overlay {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.7);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    bottom: -300px;
+    border-radius: 5px;
+    transition: bottom 1s;
+  }
+
+  &__card-overlay > p {
+    padding-top: 20px;
+    font-size: 1rem;
+    text-align: center;
+    color: var(--c-white);
+  }
+
+  &__card-link {
+    font-size: 1.5em;
+    font-weight: 600;
+    color: var(--c-white);
+    border-radius: 10px;
+    padding: 0 20px;
+    will-change: transform;
+    transition:
+      color 0.8s,
+      transform 0.8s;
+    text-decoration: none;
+  }
+
+  &__card:hover &__card-overlay {
+    bottom: 0px;
+  }
+
+  &__card-btn {
+    outline: none;
+    z-index: 1;
+    background-color: transparent;
+    border: 1px solid var(--c-white);
+    font-family: "Lato", sans-serif;
+    color: var(--c-white);
+    padding: 10px 15px 7px 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition:
+      border 0.4s,
+      color 0.4s;
+  }
+
+  &__card-btn:hover {
+    border: 1px solid var(--c-text-body-2);
+    color: var(--c-text-body-2);
+  }
+
+  &__br {
+    position: absolute;
+    width: 320px;
+    height: 300px;
+    overflow: hidden;
+  }
+}
+
+.contacts {
+  position: relative;
+  padding-top: 35px;
+  padding-bottom: 35px;
+  background-color: rgba(0, 0, 0, 0.96); // 0.70
+
+  &::before {
+    content: "";
+    background-image: url("../../images/105.jpg");
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.15;
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: inherit;
+    padding-bottom: 20px;
+  }
+
+  &__content {
+    align-self: stretch;
+    padding-left: 20px;
+  }
+
+  &__block {
+    display: flex;
+    align-items: center;
+    -moz-column-gap: 10px;
+    column-gap: 10px;
+  }
+
+  &__block:not(:last-child) {
+    margin-bottom: 20px;
+  }
+
+  &__block img {
+    width: 20px;
+    height: 20px;
+  }
+}
