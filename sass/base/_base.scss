@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  // text-decoration: none;
+  list-style: none; // убираем маркеры списков
+}
+
+html {
+  // position: relative;
+  // z-index: -2;
+  // scrollbar-gutter: stable; /* чтобы не было сдвига страницы, зафиксировать размер скролла */
+  background-color: var(--c-white);
+}
+
+body {
+  display: flex;
+  flex-direction: column; // для прижатия подвала
+  min-height: 100vh;
+  font-family: var(--f-sofia-sans);
+  font-style: normal;
+  font-size: 16px;
+  font-weight: 400;
+  // line-height: 120%; // по умолчанию 1.2 или 120%
+  color: var(--c-black);
+  // background-color: rgba(0, 0, 0, 0.96); // 0.70
+}
+
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.header,
+.footer {
+  background-color: #303b44;
+  color: rgb(153, 255, 167);
+}
+
+.main {
+  flex-grow: 1; // для прижатия подвала
+  color: brown;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 60px;
+  }
+}
+
+
