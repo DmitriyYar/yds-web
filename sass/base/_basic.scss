@@ -1,0 +1,77 @@
+// @use "../abstracts/variables" as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  // text-decoration: none;
+  list-style: none; // убираем маркеры списков
+}
+
+html {
+  // position: relative;
+  // z-index: -2;
+  scrollbar-gutter: stable; /* чтобы не было сдвига страницы, зафиксировать размер скролла */
+  background-color: var(--c-white);
+}
+
+body {
+  display: flex;
+  flex-direction: column; // для прижатия подвала
+  min-height: 100vh;
+  font-family: var(--f-sofia-sans);
+  font-style: normal;
+  font-size: 16px;
+  font-weight: 400;
+  // line-height: 120%; // по умолчанию 1.2 или 120%
+  color: var(--c-text-body-1);
+  // background-color: rgba(0, 0, 0, 0.96); // 0.70
+}
+
+.main {
+  flex-grow: 1; // для прижатия подвала
+}
+
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* .visually-hidden */
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  -webkit-clip-path: inset(50%);
+  clip-path: inset(50%);
+}
+
+.is-hidden {
+  display: none;
+}
+
+.is-visible {
+  display: block;
+  // display: unset;
+}
+
+hr {
+  margin-top: 10px;
+}
+
+// Блокировка скролла страницы, пока открыто меню
+.no-scroll {
+  overflow-y: hidden;
+}
+
+// body.no-scroll {
+//   overflow: hidden;
+//   position: fixed;
+//   width: 100%;
+//   // Важно: фиксируем текущую позицию, чтобы при снятии блокировки страница не «прыгала»
+//   // top: 0;
+// }
+
+body.modal-open {
+  overflow: hidden;
+}

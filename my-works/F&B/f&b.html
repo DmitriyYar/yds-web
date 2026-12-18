@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>F&B</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:wght@100;300;400;700;900&family=Long+Cang&family=Lora:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap"
+		rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&family=Tenor+Sans&display=swap"
+		rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+	<link rel="stylesheet" href="f&b.css">
+</head>
+
+<body>
+	<header class="header">
+		<div class="container">
+			<div class="header__wrap">
+				<a class="header__logo" href="#"><img src="icons/logo.svg" alt="icon-logo"></a>
+				<nav class="nav">
+					<ul class="nav__list">
+						<li class="nav__item"><a href="#">Каталог</a></li>
+						<li class="nav__item"><a href="#">Галерея</a></li>
+						<li class="nav__item"><a href="#">О&nbsp;лаборатории</a></li>
+						<li class="nav__item"><a href="#">Контакты</a></li>
+					</ul>
+				</nav>
+				<form class="search">
+					<button class="search__btn">
+						<img class="icon-search-in" src="icons/search.svg" alt="icon-search">
+					</button>
+				</form>
+				<a class="log-in" href="#"><img src="icons/log-in.svg" alt="icon-log-in"></a>
+			</div>
+		</div>
+	</header>
+	<main class="main">
+		<section class="hero">
+			<div class="container hero__wrap">
+				<div class="hero__content">
+					<h1 class="hero__title">Крупнейшая коллекция природных артефактов</h1>
+					<p class="hero__descr">Являясь всего лишь частью общей картины, интерактивные прототипы, которые представляют собой яркий пример
+						европейского типа
+						политической и социальной культуры.</p>
+					<a href="#" class="hero__link">
+						Исследовать
+						<svg>
+							<use xlink:href="icons/sprite.svg#arrow-right"></use>
+						</svg>
+					</a>
+				</div>
+			</div>
+		</section>
+		<section class="gallery">
+			<div class="container gallery__wrap">
+				<!-- <section class="swiper-container"> -->
+				<div class="swiper">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<article class="card">
+								<div class="card__image">
+									<div class="card__image-number"><span>2.4</span></div>
+									<img src="img/fig-1.png" alt="фигура-1">
+								</div>
+								<div class="card__content">
+									<h3 class="card__title">Fig. 1 (plant)</h3>
+									<p class="card__descr">Имеется спорная точка зрения, гласящая примерно следующее: активно развивающиеся страны третьего
+										мира
+										своевременно верифицированы.</p>
+									<button class="card__btn"><span>Подробнее</span></button>
+								</div>
+							</article>
+						</div>
+						<div class="swiper-slide">
+							<article class="card">
+								<div class="card__image">
+									<div class="card__image-number"><span>3.1</span></div>
+									<img src="img/fig-2.png" alt="фигура-1">
+								</div>
+								<div class="card__content">
+									<h3 class="card__title">Fig. 2 (plant)</h3>
+									<p class="card__descr">Прежде всего, синтетическое тестирование влечет за собой процесс внедрения и модернизации
+										условий..
+									</p>
+									<button class="card__btn"><span>Подробнее</span></button>
+								</div>
+							</article>
+						</div>
+						<div class="swiper-slide">
+							<article class="card">
+								<div class="card__image">
+									<div class="card__image-number"><span>1.2</span></div>
+									<img src="img/fig-3.png" alt="фигура-1">
+								</div>
+								<div class="card__content">
+									<h3 class="card__title">Fig. 3 (plant)</h3>
+									<p class="card__descr">Лишь непосредственные участники прогресса неоднозначны и будут в равной степени предоставлены
+										сами
+										себе
+										для работы.</p>
+									<button class="card__btn"><span>Подробнее</span></button>
+								</div>
+							</article>
+						</div>
+						<div class="swiper-slide">
+							<article class="card">
+								<div class="card__image">
+									<div class="card__image-number"><span>1.2</span></div>
+									<img src="img/fig-4.png" alt="фигура-1">
+								</div>
+								<div class="card__content">
+									<h3 class="card__title">Fig. 4 (plant)</h3>
+									<p class="card__descr">Базовый вектор развития не даёт нам иного выбора, кроме определения новых предложений.</p>
+									<button class="card__btn"><span>Подробнее</span></button>
+								</div>
+							</article>
+						</div>
+						<div class="swiper-slide">
+							<article class="card">
+								<div class="card__image">
+									<div class="card__image-number"><span>2.4</span></div>
+									<img src="img/fig-1.png" alt="фигура-1">
+								</div>
+								<div class="card__content">
+									<h3 class="card__title">Fig. 1 (plant)</h3>
+									<p class="card__descr">Имеется спорная точка зрения, гласящая примерно следующее: активно развивающиеся страны третьего
+										мира
+										своевременно верифицированы.</p>
+									<button class="card__btn"><span>Подробнее</span></button>
+								</div>
+							</article>
+						</div>
+						<div class="swiper-slide">
+							<article class="card">
+								<div class="card__image">
+									<div class="card__image-number"><span>3.1</span></div>
+									<img src="img/fig-2.png" alt="фигура-1">
+								</div>
+								<div class="card__content">
+									<h3 class="card__title">Fig. 2 (plant)</h3>
+									<p class="card__descr">Прежде всего, синтетическое тестирование влечет за собой процесс внедрения и модернизации
+										условий..
+									</p>
+									<button class="card__btn"><span>Подробнее</span></button>
+								</div>
+							</article>
+						</div>
+					</div>
+				</div>
+				<div class="swiper-nav">
+					<!-- <div class="swiper-button-prev btn"></div> -->
+					<svg class="swiper-my-btn-prev btn">
+						<use xlink:href="icons/sprite.svg#my-swiper-button-prev"></use>
+					</svg>
+					<div class="swiper-pagination"></div>
+					<!-- <div class="swiper-button-next btn"></div> -->
+					<svg class="swiper-my-btn-next btn">
+						<use xlink:href="icons/sprite.svg#my-swiper-button-next"></use>
+					</svg>
+				</div>
+			</div>
+		</section>
+		<section class="promo">
+			<div class="container promo__wrap">
+				<h2 class="promo__title">Новые артефакты</h2>
+				<div class="promo__content">
+					<div class="promo__img">
+						<img src="img/artifacts.png" alt="фото артефактов">
+					</div>
+					<article class="promo__card">
+						<h3 class="promo__card-title">Kurische Nehrung 24</h3>
+						<div class="promo__card-content">
+							<p class="promo__card-descr">Вот вам яркий пример современных тенденций&nbsp;— начало повседневной работы по&nbsp;формированию
+								позиции выявляет срочную потребность методов управления процессами.
+							</p>
+							<p class="promo__card-descr">Есть над чем задуматься: представители современных социальных резервов своевременно
+								верифицированы.</p>
+						</div>
+						<a href="#" class="promo__card-link">
+							Читать далее
+							<svg>
+								<use xlink:href="icons/sprite.svg#promo-arrow"></use>
+							</svg>
+						</a>
+					</article>
+				</div>
+			</div>
+		</section>
+		<section class="contact">
+			<div class="container contact__wrap">
+				<h2 class="contact__title">
+					Помочь проекту
+				</h2>
+				<p class="contact__descr">
+					Равным образом, экономическая повестка сегодняшнего дня не даёт нам иного выбора, кроме определения прогресса профессионального
+					сообщества. Как принято считать, элементы политического процесса рассмотрены исключительно в разрезе маркетинговых и финансовых
+					предпосылок.
+				</p>
+				<form action="#" class="contact__form">
+					<label class="form-label">
+						<input type="text" name="text" placeholder="Имя" class="form-input">
+					</label>
+					<label class="form-label">
+						<input type="email" name="email" placeholder="Email" class="form-input">
+					</label>
+					<button class="contact__btn">Отправить</button>
+				</form>
+			</div>
+		</section>
+	</main>
+	<footer class="footer">
+		<div class="footer-top">
+			<div class="container footer__wrap">
+				<ul class="social-list">
+					<li class="social-item">
+						<a href="#" class="social-link">
+							<svg class="social-svg">
+								<use xlink:href="icons/sprite.svg#youtube"></use>
+							</svg>
+						</a>
+					</li>
+					<li class="social-item">
+						<a href="#" class="social-link">
+							<svg class="social-svg">
+								<use xlink:href="icons/sprite.svg#instagram"></use>
+							</svg>
+						</a>
+					</li>
+					<li class="social-item">
+						<a href="#" class="social-link">
+							<svg class="social-svg">
+								<use xlink:href="icons/sprite.svg#facebook"></use>
+							</svg>
+						</a>
+					</li>
+					<li class="social-item">
+						<a href="#" class="social-link">
+							<svg class="social-svg">
+								<use xlink:href="icons/sprite.svg#twitter"></use>
+							</svg>
+						</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<p class="copyright">f&amp;b ® 2020</p>
+		</div>
+	</footer>
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+	<script src="f&b.js"></script>
+</body>
+
+</html>

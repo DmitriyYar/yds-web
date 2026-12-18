@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="html, css, верстка на заказ, верстка из PSD, верстка по Figma">
+  <meta name="description" content="Верстка сайтов, фронтенд-разработка">
+  <meta name="author" content="Ярыгин Дмитрий">
+  <link rel="icon" href="icons/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:wght@100;300;400;700;900&family=Long+Cang&family=Lora:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&family=Tenor+Sans&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- <script src="https://kit.fontawesome.com/1845e8ec5d.js" crossorigin="anonymous"></script> -->
+  <link rel="stylesheet" href="../table.css">
+</head>
+
+<body>
+  <header class="header">TABLE</header>
+
+  <main class="main">
+    <div class="container main__wrapper">
+      <h2>Пользователи</h2>
+      <div class="main__menu">
+        <button class="btn btn--1 btn-sort" data-sort="name">по имени</button>
+        <button class="btn btn--1 btn-sort" data-sort="id">по id</button>
+        <a href="#" id="menu-1">Добавить пользователя</a>
+      </div>
+      <!-- class="table-wrapper" id="table-users" -->
+      <div>
+        <div class="select-wrapper">
+          <span>Сортировка: </span>
+          <select class="select" id="sortSelector">
+            <option value="" selected disabled>Выберите критерий сортировки</option>
+            <option value="id-asc">По идентификатору (↑)</option>
+            <option value="id-desc">По идентификатору (↓)</option>
+            <option value="name-asc">По имени (А→Я)</option>
+            <option value="name-desc">По имени (Я→А)</option>
+            <option value="age-asc">По возрасту (↑)</option>
+            <option value="age-desc">По возрасту (↓)</option>
+          </select>
+        </div>
+        <div class="search-container">
+          <span>Поиск по: </span>
+          <select class="select" id="searchColumn">
+            <option value="name">Имени</option>
+            <option value="age">Возрасту</option>
+            <option value="email">Email</option>
+          </select>
+
+          <input class="input-base input--search" type="text" id="searchInput" placeholder="Введите поисковый запрос...">
+
+          <button class="btn btn-primary btn-custom" id="searchButton">Найти</button>
+        </div>
+
+        <table class="users-table">
+          <thead id="users-table__thead">
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Имя</th>
+              <th scope="col">Email</th>
+              <th scope="col">Возраст</th>
+              <th scope="col">Действия</th>
+            </tr>
+          </thead>
+          <tbody id="users-table__tbody"></tbody>
+        </table>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">FOOTER</footer>
+
+  <script src="../js/table.js" type="module"></script>
+</body>
+
+</html>

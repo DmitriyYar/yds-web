@@ -1,0 +1,92 @@
+.select {
+  position: relative;
+  color: inherit;
+  margin: 10px 0;
+  padding: 2px 2px 2px 2px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgba(241, 228, 228, 0.452);
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 0px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #c82333;
+  }
+}
+
+/* ******** TABLE ********** */
+.users-table {
+  width: 100%;
+  border-collapse: collapse; // убирает двойные линии между ячейками
+  font-size: 1rem;
+
+  // .table-wrapper {
+  //   width: 100%;
+  //   max-width: 800px;
+  //   margin: 20px auto;
+  // }
+
+  & th,
+  & td {
+    padding: 5px;
+    text-align: center; // горизонтальное выравнивание
+    vertical-align: middle; // вертикальное выравнивание
+    border: 1px solid #ddd;
+  }
+
+  & th {
+    background-color: #f8f9fa;
+  }
+
+  & th .arrow {
+    display: inline-block;
+    width: 1em;
+    text-align: center;
+    visibility: hidden;
+    font-size: 0.8em;
+    margin-left: 4px;
+  }
+
+  & th .arrow.visible {
+    visibility: visible;
+  }
+
+  & th[data-sort] {
+    cursor: pointer;
+    user-select: none;
+  }
+
+  & th[data-sort]::after {
+    content: "";
+    display: inline-block;
+    width: 0;
+    height: 0;
+    margin-left: 6px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid transparent;
+    border-bottom: 6px solid #c4c4c4;
+    vertical-align: middle;
+  }
+
+  & th.sorted-asc::after {
+    border-bottom-color: #333;
+  }
+
+  & th.sorted-desc::after {
+    border-top-color: #333;
+    border-bottom-color: transparent;
+  }
+
+  & th.sorted-asc,
+  & th.sorted-desc {
+    background: #f0f0f0;
+  }
+}

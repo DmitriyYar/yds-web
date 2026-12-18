@@ -1,0 +1,243 @@
+// @media print
+// @media screen and (max-width: 768px)
+// @media screen and (max-width: 480px)
+
+// bootstrap 5.1
+//  xs        sm       md   	lg     	  xl   	    xxl
+// <576px   ≥576px   ≥768px   ≥992px   ≥1200px   ≥1400px
+// Контейнер
+// 100%     540px 	  720px    960px    1140px    1320px
+
+// @media (min-width: 1200px) - ширина контейнера width: 1170px;
+// @media (min-width: 992px) - ширина контейнера width: 970px;
+// @media (min-width: 768px) - меню сворачивается
+
+// @media (max-width: 767px)
+// @media screen and (max-width: 767px)
+// @media screen and (min-width: 768px)
+// @media screen and (-webkit-min-device-pixel-ratio: 0)
+
+// @media (min-width: 768px) and (max-width: 991px)
+// @media (min-width: 992px) and (max-width: 1199px)
+
+// min-width:  768px - Этот медиа-запрос применяется, если выполняется условие:  ширина экрана >= 768px
+// max-width: 767px - Этот медиа-запрос применяется, если выполняется условие:  ширина экрана <= 768px
+
+// Media ( > or = )
+$breakpoint-xxl: 1400px;
+$breakpoint-xl: 1200px;
+$breakpoint-lg: 992px;
+$breakpoint-md: 768px;
+$breakpoint-sm: 576px;
+// Media ( < or = )
+$breakpoint-exsm: 576px;
+// Container
+$container-xxl: 1320px;
+$container-xl: 1140px;
+$container-lg: 960px;
+$container-md-lg: 850px;
+$container-md: 720px;
+$container-sm: 540px;
+
+@media (max-width: 1400px) {
+  .container {
+    max-width: $container-xl;
+  }
+}
+
+@media (max-width: 1200px) {
+  .container {
+    max-width: $container-lg;
+  }
+
+  .header__wrapper {
+    padding: 0 20px;
+  }
+
+  .section-title {
+    font-size: 38px;
+  }
+
+  .about__text {
+    font-size: 22px;
+  }
+}
+
+// планшет альбомная ориентация
+@media screen and (max-width: 992px) {
+  .container {
+    max-width: $container-md-lg;
+  }
+
+  .intro {
+    align-items: center;
+  }
+
+  .intro__heading {
+    font-size: 2.85rem;
+    padding-top: 0vh;
+  }
+
+  .intro__description {
+    row-gap: 15px;
+    margin-top: 6vh;
+  }
+
+  .intro__text {
+    font-size: 1.6rem;
+    align-self: center;
+    line-height: 38px;
+  }
+
+  .intro__text:nth-child(2) {
+    align-self: center;
+  }
+}
+
+// планшет книжная ориентация и телефон альбомная ориентация
+@media (max-width: 768px) {
+  .container {
+    max-width: $container-sm;
+  }
+
+  .menu__list {
+    position: fixed;
+    z-index: 10;
+    top: 70px;
+    right: -100%;
+    width: 100%;
+    background: rgba(14, 17, 22, 0.8);
+    transition: right 0.5s ease;
+    max-height: 100vh;
+  }
+
+  .menu__item {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .menu__list {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: start;
+    row-gap: 20px;
+    padding: 15px 0;
+  }
+
+  .menu__list--open {
+    right: 0%;
+  }
+
+  .menu-btn-toggle {
+    display: block;
+  }
+
+  .submenu {
+    position: relative;
+    top: 0;
+    max-height: 100%;
+  }
+
+  .submenu__list {
+    padding-bottom: 30px;
+    // overflow-y: auto;
+  }
+
+  /* .intro__wrapper {
+    overflow-y: auto;
+  } */
+
+  .intro__heading {
+    padding-top: 5vh;
+  }
+
+  .intro__description {
+    row-gap: 40px;
+    margin-top: 12vh;
+  }
+
+  .about__content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .about__avatar {
+    margin-right: 0;
+    margin-left: 20px;
+  }
+}
+
+// телефон книжная ориентация
+@media (max-width: 576px) {
+  .container {
+    max-width: 100%;
+  }
+
+  .intro__heading {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .intro__description {
+    margin-top: 60px;
+  }
+
+  .intro__text {
+    font-size: 1.27rem;
+    line-height: 24px;
+    text-align: center;
+  }
+
+  .about__content {
+    padding: 0 20px;
+  }
+
+  .about__text {
+    text-align: justify;
+  }
+
+  .skills__card {
+    width: 120px;
+  }
+
+  .skills__card > img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .skills__card > span {
+    font-size: 20px;
+    line-height: 20px;
+  }
+
+  .portfolio__card {
+    width: 320px;
+  }
+
+  .portfolio__card-link {
+    outline: 1px solid green;
+    color: green;
+  }
+}
+
+@media (hover: hover) {
+  .menu__item:hover .menu__link,
+  .menu__item:hover .menu__button {
+    box-shadow: 0 0 20px 0 #66b8e4 inset;
+    border-radius: 10px;
+  }
+
+  .portfolio__card-link:hover {
+    color: #62f3ae;
+    transform: scale(1.2) translateZ(0);
+  }
+}
+
+// @media (any-hover: hover) {
+// }
+
+// @media (hover: none) {
+//   // .menu__item:hover {
+//   //   background-color: green; /* Здесь указывается желаемый эффект при наведении. */
+//   // }
+// }

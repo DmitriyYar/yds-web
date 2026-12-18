@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="html, css, верстка на заказ, верстка из PSD, верстка по Figma">
+  <meta name="description" content="Верстка сайтов, фронтенд-разработка">
+  <meta name="author" content="Ярыгин Дмитрий">
+  <link rel="icon" href="icons/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:wght@100;300;400;700;900&family=Long+Cang&family=Lora:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&family=Tenor+Sans&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- <script src="https://kit.fontawesome.com/1845e8ec5d.js" crossorigin="anonymous"></script> -->
+  <link rel="stylesheet" href="../register.css">
+</head>
+
+<body>
+  <header class="header">HEADER</header>
+
+  <main class="main">
+    <div class="container main__wrapper">
+      <h2>Регистрация</h2>
+      <!-- <div class="main__menu">
+        <a href="#" id="menu-1">Список пользователей</a>
+      </div> -->
+      <form class="form" method="post" action="#">
+        <div class="form__group">
+          <label class="form__input-label" for="name">Введите имя</label>
+          <input class="input" type="text" id="name" name="name" placeholder="Дмитрий" autocomplete="name" required>
+        </div>
+        <div class="form__group">
+          <label class="form__input-label" for="email">Введите email</label>
+          <input class="input" type="email" id="email" name="email" aria-describedby="emailHelp" placeholder="ssss@mail.ru"
+            autocomplete="email" required>
+          <div class="form__input-help form-text" id="emailHelp">На этот адрес придёт письмо для подтверждения регистрации</div>
+        </div>
+        <div class="form__group">
+          <label class="form__input-label" for="age">Введите возраст</label>
+          <input class="input" type="number" id="age" name="age" placeholder="20" autocomplete="age" min="18" max="100" required>
+        </div>
+        <div class="form__group">
+          <label class="form__input-label" for="password">Введите пароль</label>
+          <input class="input" type="password" id="password" name="password" placeholder="********" autocomplete="password" required
+            minlength="8">
+        </div>
+        <div class="form__group">
+          <label class="form__input-label" for="password">Введите пароль</label>
+          <input class="input" type="password" id="password" name="password" placeholder="********" autocomplete="password" required
+            minlength="8" disabled>
+        </div>
+        <div class="form__group">
+          <label class="form__input-label" for="readonly">Поле readonly</label>
+          <input class="input" type="text" id="readonly" name="readonly" placeholder="Техт" autocomplete="readonly"
+            value="Поле можно только прочитать и скопировать" readonly>
+        </div>
+        <div class="form__group">
+          <button type="submit" class="btn btn--primary btn--md">Отправить</button>
+        </div>
+        <div class="form__group">
+          <button type="submit" class="btn btn--primary btn--sm btn--center" disabled>Отправить</button>
+        </div>
+      </form>
+      <div class="btn__group">
+        <button id="theme-toggle">Переключить тему</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">FOOTER</footer>
+
+  <script src="../js/register.js" type="module"></script>
+</body>
+
+</html>
